@@ -316,7 +316,7 @@ html, body { overflow-x: hidden; }
                   <tr>
                     <td><a href="https://aisingapore.org/research/phd-fellowship-programme/" target="_blank" class="ju-st-name">AISG PhD Fellowship</a><span class="ju-st-sub">AI Singapore</span></td>
                     <td>All nationalities (SG/PR/ASEAN encouraged)</td>
-                    <td>Annual (~Oct) — nomination by supervisor</td>
+                    <td>Aug intake: 1 Oct–31 Jan <span style="display:inline-block;background:#2a9d8f;color:#fff;font-size:0.72em;font-weight:700;padding:1px 6px;border-radius:3px;margin-left:3px;vertical-align:middle;">OPEN</span><br>Jan intake: 1 Jun–31 Jul</td>
                     <td>Full tuition, monthly stipend, and conference travel support. Focused on AI fundamental research. Nomination-based.</td>
                   </tr>
                   <tr>
