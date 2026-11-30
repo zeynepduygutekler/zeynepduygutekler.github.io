@@ -322,14 +322,8 @@ html, body { overflow-x: hidden; }
                   <tr>
                     <td><a href="https://www.a-star.edu.sg/scholarships/home/scholarships/ags--scholarship" target="_blank" class="ju-st-name">A*STAR Graduate Scholarship (AGS)</a><span class="ju-st-sub">A*STAR</span></td>
                     <td>All nationalities</td>
-                    <td>Round 1: 1 Nov–1 Feb <span style="display:inline-block;background:#2a9d8f;color:#fff;font-size:0.72em;font-weight:700;padding:1px 6px;border-radius:3px;margin-left:3px;vertical-align:middle;">OPEN</span> &nbsp;|&nbsp; Round 2: 1 Jun–10 Aug</td>
+                    <td>Round 1: 15 Dec–1 Feb &nbsp;|&nbsp; Round 2: 1 Jun–10 Aug</td>
                     <td>Full tuition, monthly stipend, and overseas research attachment support. International awardees commit to 3 years of work in Singapore post-graduation.</td>
-                  </tr>
-                  <tr>
-                    <td><a href="https://www.a-star.edu.sg/Scholarships" target="_blank" class="ju-st-name">SINGA</a><span class="ju-st-sub">Singapore International Graduate Award</span></td>
-                    <td>International students</td>
-                    <td>Annual (~Jun for Jan intake)</td>
-                    <td>Full tuition, monthly stipend, and one-time airfare grant. Joint A*STAR–NTU PhD programme.</td>
                   </tr>
                   <tr>
                     <td><a href="https://www.psc.gov.sg/scholarships/postgraduate-scholarships/lee-kuan-yew-scholarship" target="_blank" class="ju-st-name">Lee Kuan Yew Scholarship</a><span class="ju-st-sub">Public Service Commission</span></td>
