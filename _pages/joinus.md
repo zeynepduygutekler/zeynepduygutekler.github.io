@@ -272,7 +272,7 @@ html, body { overflow-x: hidden; }
         </div>
         <p style="font-size:0.79em; font-weight:700; color:#0d2244; margin:0 0 5px;">Intake Deadlines</p>
         <ul style="margin:0 0 8px; padding-left:17px;">
-          <li style="font-size:0.82em; color:#444; margin-bottom:4px;">August 2027 Intake: deadline <strong>31 January</strong> (portal opens 1 Oct 2026)</li>
+          <li style="font-size:0.82em; color:#444; margin-bottom:4px;">August 2027 Intake: deadline <strong>31 January</strong> (portal opens 1 Oct 2026) <span style="display:inline-block;background:#2a9d8f;color:#fff;font-size:0.72em;font-weight:700;padding:1px 6px;border-radius:3px;margin-left:3px;vertical-align:middle;">OPEN</span></li>
           <li style="font-size:0.82em; color:#444; margin-bottom:4px;">January 2028 Intake: deadline <strong>31 July</strong> (portal opens 1 Jun 2027)</li>
         </ul>
         <p style="font-size:0.79em; color:#555; margin:0 0 20px; line-height:1.65;">Before starting this process, please read through the <a href="https://www.ntu.edu.sg/admissions/graduate/radmissionguide?utm" target="_blank" style="color:#2a9d8f;font-weight:600;">NTU Graduate Admission Guidelines</a> carefully to understand the full process, eligibility, and document requirements.</p>
