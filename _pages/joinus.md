@@ -439,9 +439,9 @@ html, body { overflow-x: hidden; }
                   <td>Highly competitive national fellowship for establishing an independent research programme. Comes with a substantial 5-year grant.</td>
                 </tr>
                 <tr>
-                  <td><a href="https://www.a-star.edu.sg/Scholarships" target="_blank" class="ju-st-name">A*STAR Research Fellowship Singapore</a><span class="ju-st-sub">Agency for Science, Technology and Research</span></td>
-                  <td>Singapore citizens &amp; PRs</td>
-                  <td>Annual</td>
+                  <td><a href="https://www.a-star.edu.sg/scholarships/home/scholarships/astar-international-fellowship" target="_blank" class="ju-st-name">A*STAR International Fellowship</a><span class="ju-st-sub">Agency for Science, Technology and Research</span></td>
+                  <td>Singapore citizens &amp; PRs (exceptional non-SPRs considered)</td>
+                  <td>Cycle 1: Jan–Apr &nbsp;|&nbsp; Cycle 2: Jul–Oct</td>
                   <td>Supports postdoctoral research at A*STAR institutes or local universities, with a focus on applied research.</td>
                 </tr>
                 <tr>
